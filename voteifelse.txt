@@ -1,0 +1,6 @@
+
+age=int(input('Enter age :"))
+of age>=18:
+	print("You can vote")
+else:
+	print("sorry, you are not eligible")
